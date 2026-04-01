@@ -1,0 +1,52 @@
+.showlogin {
+  display: block;
+}
+.container {
+  max-width: 300px;
+  margin: auto;
+  box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+  margin-top: 50px;
+  padding: 15px;
+  background-color: #ffffff;
+  border-radius: var(--border-radius);
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+label {
+  margin-left: 3px;
+}
+input {
+  border: 1px solid #333;
+  padding: 10px;
+  border-radius: var(--border-radius);
+  font-size: 18px;
+  font-weight: bold;
+}
+
+input::placeholder {
+  font-size: 14px;
+}
+.ip {
+  display: flex;
+  flex-direction: column;
+}
+#ip-error-text {
+  display: none;
+  margin-top: -7px;
+  color: red;
+}
+#auth-error {
+  display: none;
+  text-align: center;
+  color: red;
+}
+button {
+  margin: auto;
+  width: 100px;
+  height: 35px;
+  font-size: 17px;
+  margin-top: 10px;
+}

@@ -1,0 +1,25 @@
+:root {
+  --border-radius: 5px;
+}
+body {
+  background-color: rgb(128, 141, 219);
+  user-select: none;
+}
+input,
+select {
+  border: 1px solid #333;
+  padding: 5px 9px;
+  border-radius: var(--border-radius);
+  font-weight: bold;
+  margin-bottom: 7px;
+}
+button {
+  display: block;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  font-weight: bold;
+  background-color: rgb(76, 69, 216);
+  color: #ffffff;
+  border-radius: var(--border-radius);
+}

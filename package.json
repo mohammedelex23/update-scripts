@@ -1,0 +1,19 @@
+{
+  "name": "update-scripts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "ejs": "^4.0.1",
+    "express": "^5.2.1",
+    "expressjs": "^1.0.1",
+    "node-routeros": "^1.6.8"
+  }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/all.css" />
+  <link rel="stylesheet" href="/main.css" />
+  <title>Document</title>
+</head>
+
+<body>
+  <div class="main">
+    <form id="updateForm">
+      <!-- identity -->
+      <h2 style="color: blue;" class="identity">
+        <%= identity %>
+      </h2>
+      <h3>Update Scripts</h3>
+      <p>realtime, loginfix and onlogin</p>
+      <button id="updateBtn" style="margin: auto;margin-bottom: 30px;" type="submit">Update</button>
+      <button id="realWeek" class="normal-btn" type="button">Update real-week</button>
+      <button id="realMonth" class="normal-btn" type="button">Update real-month</button>
+      <br />
+      <button id="updatestats" class="normal-btn" type="button">add updatestats scheduler</button>
+    </form>
+  </div>
+
+  <script src="js/main.js"></script>
+  <div id="success" class="success-container">
+    <div class="success">
+      <p style="direction: rtl">تمت الطباعة بنجاح!</p>
+      <button onclick="reload()" style="margin-left: unset">موافق</button>
+    </div>
+  </div>
+</body>
+
+</html>
